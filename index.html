@@ -1,0 +1,1944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GL Bajaj Smart ERP Portal</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Chart.js -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ================= LOADER ================= -->
+
+<div id="loader">
+
+    <div class="loader-circle"></div>
+
+    <h2>GL Bajaj Smart ERP</h2>
+
+    <p>Loading Dashboard...</p>
+
+</div>
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="logo-section">
+
+        <img src="assets/logo.png"
+             alt="College Logo"
+             class="logo">
+
+        <h2>GL Bajaj</h2>
+
+        <span>Smart ERP Portal</span>
+
+    </div>
+
+    <ul class="menu">
+
+        <li class="active" data-page="dashboard">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+
+        </li>
+
+        <li data-page="profile">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+            <span>Student Profile</span>
+
+        </li>
+
+        <li data-page="subjects">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <span>Subjects</span>
+
+        </li>
+
+        <li data-page="attendance">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <span>Attendance</span>
+
+        </li>
+
+        <li data-page="marks">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <span>Internal Marks</span>
+
+        </li>
+
+        <li data-page="timetable">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <span>Timetable</span>
+
+        </li>
+
+        <li data-page="notices">
+
+            <i class="fa-solid fa-bullhorn"></i>
+
+            <span>Notices</span>
+
+        </li>
+
+        <li data-page="achievements">
+
+            <i class="fa-solid fa-trophy"></i>
+
+            <span>Achievements</span>
+
+        </li>
+
+        <li data-page="settings">
+
+            <i class="fa-solid fa-gear"></i>
+
+            <span>Settings</span>
+
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<main class="main-content">
+
+<!-- ================= HEADER ================= -->
+
+<header class="top-header">
+
+    <div class="header-left">
+
+        <h1 id="greeting">
+
+            Welcome Back,
+
+            <span>Shubham Chand 👋</span>
+
+        </h1>
+
+        <p>
+
+            Computer Science & Engineering |
+
+            Semester 5 |
+
+            Roll No. 317 |
+
+            Batch 2024–2028
+
+        </p>
+
+    </div>
+
+    <div class="header-right">
+
+        <div class="live-clock">
+
+            <i class="fa-regular fa-clock"></i>
+
+            <span id="clock">
+
+                00:00:00
+
+            </span>
+
+        </div>
+
+        <button id="themeBtn">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ================= MOVING ANNOUNCEMENT ================= -->
+
+<div class="announcement">
+
+    <div class="announcement-track">
+
+        🎓 GL BAJAJ INSTITUTE OF TECHNOLOGY & MANAGEMENT • 
+
+        📢 Welcome Shubham Chand • 
+
+        📚 Computer Science & Engineering • 
+
+        💻 Smart ERP Portal • 
+
+        📝 Internal Assessment Updated • 
+
+        ⭐ Keep Learning • 
+
+        🎯 Success Comes From Consistency • 
+
+        🎓 GL BAJAJ INSTITUTE OF TECHNOLOGY & MANAGEMENT • 
+
+        📢 Welcome Shubham Chand • 
+
+        📚 Computer Science & Engineering • 
+
+        💻 Smart ERP Portal •
+
+    </div>
+
+</div>
+
+<!-- ================= DASHBOARD PAGE ================= -->
+
+<section id="dashboard" class="page active">
+    <!-- ================= HERO BANNER ================= -->
+
+<section class="hero-banner">
+
+    <img src="assets/banner.png"
+         alt="GL Bajaj Banner"
+         class="banner-img">
+
+    <div class="hero-glow"></div>
+
+</section>
+
+<!-- ================= QUICK STATS ================= -->
+
+<section class="stats-grid">
+
+    <div class="stat-card blue">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-calendar-check"></i>
+        </div>
+
+        <div class="stat-info">
+
+            <h4>Attendance</h4>
+
+            <h2 class="counter" data-target="92">0%</h2>
+
+            <span>Excellent</span>
+
+        </div>
+
+    </div>
+
+    <div class="stat-card green">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div class="stat-info">
+
+            <h4>CGPA</h4>
+
+            <h2>8.65</h2>
+
+            <span>Current Semester</span>
+
+        </div>
+
+    </div>
+
+    <div class="stat-card purple">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-book-open"></i>
+        </div>
+
+        <div class="stat-info">
+
+            <h4>Subjects</h4>
+
+            <h2>6</h2>
+
+            <span>Running</span>
+
+        </div>
+
+    </div>
+
+    <div class="stat-card orange">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-bell"></i>
+        </div>
+
+        <div class="stat-info">
+
+            <h4>Unread Notices</h4>
+
+            <h2>4</h2>
+
+            <span>Latest</span>
+
+        </div>
+
+    </div>
+
+    <div class="stat-card red">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-file-lines"></i>
+        </div>
+
+        <div class="stat-info">
+
+            <h4>Assignments</h4>
+
+            <h2>12</h2>
+
+            <span>Completed</span>
+
+        </div>
+
+    </div>
+
+    <div class="stat-card cyan">
+
+        <div class="stat-icon">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <div class="stat-info">
+
+            <h4>Coding Score</h4>
+
+            <h2>1540</h2>
+
+            <span>Practice Points</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= DASHBOARD GRID ================= -->
+
+<section class="dashboard-grid">
+
+    <!-- LEFT -->
+
+    <div class="left-column">
+
+        <!-- Today's Classes -->
+
+        <div class="glass-card">
+
+            <div class="card-header">
+
+                <h3>
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    Today's Classes
+
+                </h3>
+
+            </div>
+
+            <div class="class-item">
+
+                <span>09:00 AM</span>
+
+                <div>
+
+                    <strong>Database Management System</strong>
+
+                    <small>Dr. Sharma • B-301</small>
+
+                </div>
+
+            </div>
+
+            <div class="class-item">
+
+                <span>10:00 AM</span>
+
+                <div>
+
+                    <strong>Operating System</strong>
+
+                    <small>Prof. Singh • B-304</small>
+
+                </div>
+
+            </div>
+
+            <div class="class-item active-class">
+
+                <span>11:15 AM</span>
+
+                <div>
+
+                    <strong>Computer Networks</strong>
+
+                    <small>Prof. Verma • C-102</small>
+
+                </div>
+
+            </div>
+
+            <div class="class-item">
+
+                <span>01:00 PM</span>
+
+                <div>
+
+                    <strong>Design & Analysis of Algorithms</strong>
+
+                    <small>Dr. Gupta • A-204</small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Quote -->
+
+        <div class="glass-card quote-card">
+
+            <h3>
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                Quote of the Day
+
+            </h3>
+
+            <p>
+
+                "Success doesn't come from what you do occasionally.
+
+                It comes from what you do consistently."
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right-column">
+
+        <!-- Academic Progress -->
+
+        <div class="glass-card">
+
+            <div class="card-header">
+
+                <h3>
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    Academic Progress
+
+                </h3>
+
+            </div>
+
+            <div class="progress-box">
+
+                <p>Attendance</p>
+
+                <div class="progress">
+
+                    <div class="progress-fill attendance-fill"></div>
+
+                </div>
+
+            </div>
+
+            <div class="progress-box">
+
+                <p>Assignments</p>
+
+                <div class="progress">
+
+                    <div class="progress-fill assignment-fill"></div>
+
+                </div>
+
+            </div>
+
+            <div class="progress-box">
+
+                <p>Internal Marks</p>
+
+                <div class="progress">
+
+                    <div class="progress-fill marks-fill"></div>
+
+                </div>
+
+            </div>
+
+            <div class="progress-box">
+
+                <p>Course Completion</p>
+
+                <div class="progress">
+
+                    <div class="progress-fill course-fill"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Actions -->
+
+        <div class="glass-card">
+
+            <div class="card-header">
+
+                <h3>
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    Quick Actions
+
+                </h3>
+
+            </div>
+
+            <div class="quick-actions">
+
+                <button>📅 Timetable</button>
+
+                <button>📝 Marks</button>
+
+                <button>📢 Notices</button>
+
+                <button>📚 Subjects</button>
+
+                <button>🎓 Profile</button>
+
+                <button>⚙ Settings</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+<!-- ================= STUDENT PROFILE ================= -->
+
+<section id="profile" class="page">
+
+    <div class="page-header">
+    
+    <h2>
+    <i class="fa-solid fa-user-graduate"></i>
+    Student Profile
+    </h2>
+    
+    <p>Your academic profile and personal information.</p>
+    
+    </div>
+    
+    <div class="profile-layout">
+    
+    <!-- Left Profile Card -->
+    
+    <div class="profile-card">
+    
+    <div class="profile-cover"></div>
+    
+    <img src="assets/avatar.png"
+         class="profile-avatar"
+         alt="Student Avatar">
+    
+    <h2>Shubham Chand</h2>
+    
+    <p class="branch">
+    Computer Science & Engineering
+    </p>
+    
+    <span class="student-badge">
+    Active Student
+    </span>
+    
+    <div class="mini-stats">
+    
+    <div>
+    
+    <h3>92%</h3>
+    
+    <p>Attendance</p>
+    
+    </div>
+    
+    <div>
+    
+    <h3>8.65</h3>
+    
+    <p>CGPA</p>
+    
+    </div>
+    
+    <div>
+    
+    <h3>6</h3>
+    
+    <p>Subjects</p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    <!-- Right Details -->
+    
+    <div class="details-column">
+    
+    <div class="glass-card">
+    
+    <h3>
+    
+    <i class="fa-solid fa-id-card"></i>
+    
+    Personal Information
+    
+    </h3>
+    
+    <table class="info-table">
+    
+    <tr>
+    
+    <td>Full Name</td>
+    
+    <td>Shubham Chand</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Father's Name</td>
+    
+    <td>XXXXXXXXXX</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Roll Number</td>
+    
+    <td>317</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Enrollment No.</td>
+    
+    <td>XXXXXXXX317</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Date of Birth</td>
+    
+    <td>30 December 2004</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Blood Group</td>
+    
+    <td>B+</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Email</td>
+    
+    <td>shubhamchandXX@gmail.com</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Phone</td>
+    
+    <td>+91 914045XXXX</td>
+    
+    </tr>
+    
+    </table>
+    
+    </div>
+    
+    <div class="glass-card">
+    
+    <h3>
+    
+    <i class="fa-solid fa-building-columns"></i>
+    
+    Academic Information
+    
+    </h3>
+    
+    <table class="info-table">
+    
+    <tr>
+    
+    <td>College</td>
+    
+    <td>GL Bajaj Institute of Technology & Management</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>University</td>
+    
+    <td>Dr. A.P.J. Abdul Kalam Technical University</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Branch</td>
+    
+    <td>Computer Science & Engineering</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Semester</td>
+    
+    <td>5th Semester</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Section</td>
+    
+    <td>CSE-E</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Batch</td>
+    
+    <td>2024–2028</td>
+    
+    </tr>
+    
+    <tr>
+    
+    <td>Academic Status</td>
+    
+    <td><span class="status-active">Excellent</span></td>
+    
+    </tr>
+    
+    </table>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    <!-- Skills -->
+    
+    <div class="glass-card skills-card">
+    
+    <h3>
+    
+    <i class="fa-solid fa-chart-simple"></i>
+    
+    Skills & Performance
+    
+    </h3>
+    
+    <div class="skill">
+    
+    <div class="skill-head">
+    
+    <span>Programming</span>
+    
+    <span>92%</span>
+    
+    </div>
+    
+    <div class="skill-bar">
+    
+    <div class="skill-fill programming"></div>
+    
+    </div>
+    
+    </div>
+    
+    <div class="skill">
+    
+    <div class="skill-head">
+    
+    <span>Problem Solving</span>
+    
+    <span>88%</span>
+    
+    </div>
+    
+    <div class="skill-bar">
+    
+    <div class="skill-fill problem"></div>
+    
+    </div>
+    
+    </div>
+    
+    <div class="skill">
+    
+    <div class="skill-head">
+    
+    <span>Database</span>
+    
+    <span>86%</span>
+    
+    </div>
+    
+    <div class="skill-bar">
+    
+    <div class="skill-fill database"></div>
+    
+    </div>
+    
+    </div>
+    
+    <div class="skill">
+    
+    <div class="skill-head">
+    
+    <span>Communication</span>
+    
+    <span>90%</span>
+    
+    </div>
+    
+    <div class="skill-bar">
+    
+    <div class="skill-fill communication"></div>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+<!-- ================= SUBJECTS ================= -->
+
+<section id="subjects" class="page">
+
+    <div class="page-header">
+
+        <h2>
+
+            <i class="fa-solid fa-book-open"></i>
+
+            Current Semester Subjects
+
+        </h2>
+
+        <p>Semester 5 • Computer Science & Engineering</p>
+
+    </div>
+
+    <div class="subjects-grid">
+
+        <div class="subject-card">
+
+            <div class="subject-top">
+
+                <i class="fa-solid fa-database"></i>
+
+                <span class="subject-code">KCS501</span>
+
+            </div>
+
+            <h3>Database Management System</h3>
+
+            <p><strong>Faculty:</strong> Dr. Sharma</p>
+
+            <p><strong>Credits:</strong> 4</p>
+
+            <div class="subject-progress">
+
+                <div class="subject-fill dbms-fill"></div>
+
+            </div>
+
+            <span class="subject-status completed">
+
+                Course Progress 82%
+
+            </span>
+
+        </div>
+
+        <div class="subject-card">
+
+            <div class="subject-top">
+
+                <i class="fa-solid fa-desktop"></i>
+
+                <span class="subject-code">KCS502</span>
+
+            </div>
+
+            <h3>Operating System</h3>
+
+            <p><strong>Faculty:</strong> Prof. Singh</p>
+
+            <p><strong>Credits:</strong> 4</p>
+
+            <div class="subject-progress">
+
+                <div class="subject-fill os-fill"></div>
+
+            </div>
+
+            <span class="subject-status running">
+
+                Course Progress 78%
+
+            </span>
+
+        </div>
+
+        <div class="subject-card">
+
+            <div class="subject-top">
+
+                <i class="fa-solid fa-network-wired"></i>
+
+                <span class="subject-code">KCS503</span>
+
+            </div>
+
+            <h3>Computer Networks</h3>
+
+            <p><strong>Faculty:</strong> Prof. Verma</p>
+
+            <p><strong>Credits:</strong> 4</p>
+
+            <div class="subject-progress">
+
+                <div class="subject-fill cn-fill"></div>
+
+            </div>
+
+            <span class="subject-status running">
+
+                Course Progress 74%
+
+            </span>
+
+        </div>
+
+        <div class="subject-card">
+
+            <div class="subject-top">
+
+                <i class="fa-solid fa-code"></i>
+
+                <span class="subject-code">KCS504</span>
+
+            </div>
+
+            <h3>Design & Analysis of Algorithms</h3>
+
+            <p><strong>Faculty:</strong> Dr. Gupta</p>
+
+            <p><strong>Credits:</strong> 4</p>
+
+            <div class="subject-progress">
+
+                <div class="subject-fill daa-fill"></div>
+
+            </div>
+
+            <span class="subject-status running">
+
+                Course Progress 69%
+
+            </span>
+
+        </div>
+
+        <div class="subject-card">
+
+            <div class="subject-top">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <span class="subject-code">KCS505</span>
+
+            </div>
+
+            <h3>Software Engineering</h3>
+
+            <p><strong>Faculty:</strong> Prof. Mishra</p>
+
+            <p><strong>Credits:</strong> 3</p>
+
+            <div class="subject-progress">
+
+                <div class="subject-fill se-fill"></div>
+
+            </div>
+
+            <span class="subject-status running">
+
+                Course Progress 71%
+
+            </span>
+
+        </div>
+
+        <div class="subject-card">
+
+            <div class="subject-top">
+
+                <i class="fa-solid fa-flask"></i>
+
+                <span class="subject-code">KCS551</span>
+
+            </div>
+
+            <h3>Python Programming Lab</h3>
+
+            <p><strong>Faculty:</strong> Prof. Saxena</p>
+
+            <p><strong>Credits:</strong> 2</p>
+
+            <div class="subject-progress">
+
+                <div class="subject-fill python-fill"></div>
+
+            </div>
+
+            <span class="subject-status lab">
+
+                Practical Course
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Subject Summary -->
+
+    <div class="glass-card">
+
+        <h3>
+
+            <i class="fa-solid fa-chart-pie"></i>
+
+            Semester Summary
+
+        </h3>
+
+        <div class="summary-grid">
+
+            <div class="summary-item">
+
+                <h2>6</h2>
+
+                <p>Total Subjects</p>
+
+            </div>
+
+            <div class="summary-item">
+
+                <h2>21</h2>
+
+                <p>Total Credits</p>
+
+            </div>
+
+            <div class="summary-item">
+
+                <h2>82%</h2>
+
+                <p>Average Progress</p>
+
+            </div>
+
+            <div class="summary-item">
+
+                <h2>8.65</h2>
+
+                <p>Current CGPA</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= ATTENDANCE ================= -->
+
+<section id="attendance" class="page">
+
+    <div class="page-header">
+
+        <h2>
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            Attendance Dashboard
+
+        </h2>
+
+        <p>Your attendance analytics for the current semester.</p>
+
+    </div>
+
+    <!-- Overall Attendance -->
+
+    <div class="attendance-overview">
+
+        <div class="attendance-circle-card">
+
+            <canvas id="attendanceChart"></canvas>
+
+            <h2>92%</h2>
+
+            <p>Overall Attendance</p>
+
+        </div>
+
+        <div class="attendance-summary">
+
+            <div class="summary-box">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h3>138</h3>
+
+                <span>Classes Attended</span>
+
+            </div>
+
+            <div class="summary-box">
+
+                <i class="fa-solid fa-circle-xmark"></i>
+
+                <h3>12</h3>
+
+                <span>Classes Missed</span>
+
+            </div>
+
+            <div class="summary-box">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <h3>150</h3>
+
+                <span>Total Classes</span>
+
+            </div>
+
+            <div class="summary-box">
+
+                <i class="fa-solid fa-ranking-star"></i>
+
+                <h3>A+</h3>
+
+                <span>Attendance Grade</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Subject Wise Attendance -->
+
+    <div class="glass-card">
+
+        <h3>
+
+            <i class="fa-solid fa-book"></i>
+
+            Subject-wise Attendance
+
+        </h3>
+
+        <div class="attendance-list">
+
+            <div class="attendance-item">
+
+                <div>
+
+                    <strong>Database Management System</strong>
+
+                    <p>46 / 50 Classes</p>
+
+                </div>
+
+                <span class="attendance-badge excellent">92%</span>
+
+            </div>
+
+            <div class="attendance-progress">
+
+                <div class="attendance-fill dbms-att"></div>
+
+            </div>
+
+            <div class="attendance-item">
+
+                <div>
+
+                    <strong>Operating System</strong>
+
+                    <p>44 / 48 Classes</p>
+
+                </div>
+
+                <span class="attendance-badge excellent">91%</span>
+
+            </div>
+
+            <div class="attendance-progress">
+
+                <div class="attendance-fill os-att"></div>
+
+            </div>
+
+            <div class="attendance-item">
+
+                <div>
+
+                    <strong>Computer Networks</strong>
+
+                    <p>39 / 45 Classes</p>
+
+                </div>
+
+                <span class="attendance-badge good">87%</span>
+
+            </div>
+
+            <div class="attendance-progress">
+
+                <div class="attendance-fill cn-att"></div>
+
+            </div>
+
+            <div class="attendance-item">
+
+                <div>
+
+                    <strong>Design & Analysis of Algorithms</strong>
+
+                    <p>41 / 46 Classes</p>
+
+                </div>
+
+                <span class="attendance-badge good">89%</span>
+
+            </div>
+
+            <div class="attendance-progress">
+
+                <div class="attendance-fill daa-att"></div>
+
+            </div>
+
+            <div class="attendance-item">
+
+                <div>
+
+                    <strong>Software Engineering</strong>
+
+                    <p>43 / 47 Classes</p>
+
+                </div>
+
+                <span class="attendance-badge excellent">91%</span>
+
+            </div>
+
+            <div class="attendance-progress">
+
+                <div class="attendance-fill se-att"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Monthly Trend -->
+
+    <div class="glass-card">
+
+        <h3>
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Monthly Attendance Trend
+
+        </h3>
+
+        <canvas id="attendanceTrendChart"></canvas>
+
+    </div>
+
+</section>
+<!-- ================= INTERNAL MARKS ================= -->
+
+<section id="marks" class="page">
+
+    <div class="page-header">
+
+        <h2>
+            <i class="fa-solid fa-chart-column"></i>
+            Internal Marks Dashboard
+        </h2>
+
+        <p>Performance analysis of all subjects.</p>
+
+    </div>
+
+    <!-- Performance Cards -->
+
+    <div class="marks-cards">
+
+        <div class="marks-card">
+
+            <i class="fa-solid fa-trophy"></i>
+
+            <h3>Class Rank</h3>
+
+            <h1>18</h1>
+
+            <span>Out of 180 Students</span>
+
+        </div>
+
+        <div class="marks-card">
+
+            <i class="fa-solid fa-award"></i>
+
+            <h3>Average Marks</h3>
+
+            <h1>25.6</h1>
+
+            <span>Out of 30</span>
+
+        </div>
+
+        <div class="marks-card">
+
+            <i class="fa-solid fa-star"></i>
+
+            <h3>Highest Subject</h3>
+
+            <h1>DBMS</h1>
+
+            <span>29 / 30</span>
+
+        </div>
+
+        <div class="marks-card">
+
+            <i class="fa-solid fa-arrow-trend-up"></i>
+
+            <h3>Predicted GPA</h3>
+
+            <h1>8.9</h1>
+
+            <span>Current Semester</span>
+
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+
+    <div class="charts-grid">
+
+        <div class="glass-card">
+
+            <h3>
+
+                <i class="fa-solid fa-chart-bar"></i>
+
+                Subject-wise Marks
+
+            </h3>
+
+            <canvas id="marksChart"></canvas>
+
+        </div>
+
+        <div class="glass-card">
+
+            <h3>
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                Performance Distribution
+
+            </h3>
+
+            <canvas id="performanceChart"></canvas>
+
+        </div>
+
+    </div>
+
+    <!-- Subject Wise Marks -->
+
+    <div class="glass-card">
+
+        <h3>
+
+            <i class="fa-solid fa-table"></i>
+
+            Internal Assessment Marks
+
+        </h3>
+
+        <table class="modern-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Subject</th>
+
+                    <th>Internal-I</th>
+
+                    <th>Internal-II</th>
+
+                    <th>Total</th>
+
+                    <th>Grade</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>Database Management System</td>
+
+                    <td>14</td>
+
+                    <td>15</td>
+
+                    <td>29</td>
+
+                    <td><span class="grade aplus">A+</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Operating System</td>
+
+                    <td>13</td>
+
+                    <td>14</td>
+
+                    <td>27</td>
+
+                    <td><span class="grade a">A</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Computer Networks</td>
+
+                    <td>12</td>
+
+                    <td>14</td>
+
+                    <td>26</td>
+
+                    <td><span class="grade a">A</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>DAA</td>
+
+                    <td>13</td>
+
+                    <td>13</td>
+
+                    <td>26</td>
+
+                    <td><span class="grade a">A</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Software Engineering</td>
+
+                    <td>14</td>
+
+                    <td>13</td>
+
+                    <td>27</td>
+
+                    <td><span class="grade a">A</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Python Lab</td>
+
+                    <td>15</td>
+
+                    <td>15</td>
+
+                    <td>30</td>
+
+                    <td><span class="grade aplus">A+</span></td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Performance Insights -->
+
+    <div class="glass-card">
+
+        <h3>
+
+            <i class="fa-solid fa-lightbulb"></i>
+
+            Performance Insights
+
+        </h3>
+
+        <div class="insight-grid">
+
+            <div class="insight-card">
+
+                🏆
+
+                <h4>Best Subject</h4>
+
+                <p>Python Lab (30/30)</p>
+
+            </div>
+
+            <div class="insight-card">
+
+                📚
+
+                <h4>Needs Attention</h4>
+
+                <p>Computer Networks</p>
+
+            </div>
+
+            <div class="insight-card">
+
+                📈
+
+                <h4>Improvement</h4>
+
+                <p>+6% From Last Test</p>
+
+            </div>
+
+            <div class="insight-card">
+
+                🎯
+
+                <h4>Target GPA</h4>
+
+                <p>9.2 CGPA</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= TIMETABLE ================= -->
+
+<section id="timetable" class="page">
+
+    <div class="page-header">
+
+        <h2><i class="fa-solid fa-clock"></i> Today's Timetable</h2>
+
+        <p>Your daily academic schedule.</p>
+
+    </div>
+
+    <div class="glass-card">
+
+        <table class="modern-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>Time</th>
+
+                    <th>Subject</th>
+
+                    <th>Faculty</th>
+
+                    <th>Room</th>
+
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>09:00 - 10:00</td>
+
+                    <td>DBMS</td>
+
+                    <td>Dr. Sharma</td>
+
+                    <td>B-301</td>
+
+                    <td><span class="completed">Completed</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>10:00 - 11:00</td>
+
+                    <td>Operating System</td>
+
+                    <td>Prof. Singh</td>
+
+                    <td>B-304</td>
+
+                    <td><span class="completed">Completed</span></td>
+
+                </tr>
+
+                <tr class="current-class">
+
+                    <td>11:15 - 12:15</td>
+
+                    <td>Computer Networks</td>
+
+                    <td>Prof. Verma</td>
+
+                    <td>C-102</td>
+
+                    <td><span class="running">Current</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>01:00 - 02:00</td>
+
+                    <td>DAA</td>
+
+                    <td>Dr. Gupta</td>
+
+                    <td>A-204</td>
+
+                    <td><span class="upcoming">Upcoming</span></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>02:00 - 03:00</td>
+
+                    <td>Software Engineering</td>
+
+                    <td>Prof. Mishra</td>
+
+                    <td>B-110</td>
+
+                    <td><span class="upcoming">Upcoming</span></td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- ================= NOTICES ================= -->
+
+<section id="notices" class="page">
+
+    <div class="page-header">
+
+        <h2><i class="fa-solid fa-bullhorn"></i> Latest Notices</h2>
+
+        <p>Recent announcements from the college.</p>
+
+    </div>
+
+    <div class="notice-grid">
+
+        <div class="notice-card">
+
+            <span class="new-badge">NEW</span>
+
+            <h3>Mid Semester Examination</h3>
+
+            <p>Examinations will begin from 18 August 2026.</p>
+
+            <small>2 Hours Ago</small>
+
+        </div>
+
+        <div class="notice-card">
+
+            <span class="new-badge">NEW</span>
+
+            <h3>Hackathon Registration</h3>
+
+            <p>Register before 12 August for the Annual Coding Hackathon.</p>
+
+            <small>Today</small>
+
+        </div>
+
+        <div class="notice-card">
+
+            <h3>Library Notice</h3>
+
+            <p>Library will remain open till 8:00 PM during examinations.</p>
+
+            <small>Yesterday</small>
+
+        </div>
+
+        <div class="notice-card">
+
+            <h3>Placement Training</h3>
+
+            <p>Aptitude classes begin from Monday in Seminar Hall.</p>
+
+            <small>3 Days Ago</small>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievements" class="page">
+
+    <div class="page-header">
+
+        <h2><i class="fa-solid fa-trophy"></i> Achievements</h2>
+
+        <p>Your accomplishments and milestones.</p>
+
+    </div>
+
+    <div class="achievement-grid">
+
+        <div class="achievement-card">
+
+            🏆
+
+            <h3>Hackathon Finalist</h3>
+
+            <p>Top 20 Teams</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            🥇
+
+            <h3>Coding Contest</h3>
+
+            <p>Rank #42</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            📜
+
+            <h3>Certificates</h3>
+
+            <p>8 Completed</p>
+
+        </div>
+
+        <div class="achievement-card">
+
+            💻
+
+            <h3>Projects</h3>
+
+            <p>3 Live Projects</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SETTINGS ================= -->
+
+<section id="settings" class="page">
+
+    <div class="page-header">
+
+        <h2><i class="fa-solid fa-gear"></i> Settings</h2>
+
+        <p>Customize your ERP experience.</p>
+
+    </div>
+
+    <div class="settings-grid">
+
+        <button id="themeToggle">
+
+            🌙 Toggle Dark Mode
+
+        </button>
+
+        <button>
+
+            👤 Edit Profile
+
+        </button>
+
+        <button>
+
+            🔔 Notification Settings
+
+        </button>
+
+        <button>
+
+            🔒 Change Password
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <img src="assets/logo.png" class="footer-logo">
+
+        <h3>GL Bajaj Smart ERP Portal</h3>
+
+        <p>Designed & Developed by <strong>Shubham Chand</strong></p>
+
+        <p>Computer Science & Engineering • Batch 2024–2028</p>
+
+        <p>©️ 2026 All Rights Reserved</p>
+
+    </div>
+
+</footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
